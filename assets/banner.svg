@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="AI Engineering بالعربية">
+<rect width="1200" height="300" fill="#0B1F3A"/>
+<circle cx="1050" cy="60" r="150" fill="#12325C"/>
+<circle cx="1120" cy="260" r="110" fill="#0F6E56" opacity="0.55"/>
+<circle cx="90" cy="280" r="90" fill="#185FA5" opacity="0.45"/>
+<g stroke="#1D9E75" stroke-width="2" fill="none" opacity="0.9"><path d="M820 210 L900 160 L980 200 L1060 140"/></g>
+<g fill="#5DCAA5"><circle cx="820" cy="210" r="7"/><circle cx="900" cy="160" r="7"/><circle cx="980" cy="200" r="7"/><circle cx="1060" cy="140" r="7"/></g>
+<text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" fill="#FFFFFF">AI Engineering</text>
+<text x="600" y="190" text-anchor="middle" font-family="Cairo, Segoe UI, Arial, sans-serif" font-size="44" fill="#5DCAA5">بالعربية</text>
+<text x="600" y="244" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#B5D4F4">48 lessons  |  10 chapters  |  Arabic study notes on Chip Huyen's book</text>
+</svg>
