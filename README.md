@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI Engineering بالعربية
+<img src="assets/banner.svg" alt="AI Engineering بالعربية" width="100%">بالعربية
 
 **48 درسًا على شكل سلايدات عن كتاب _AI Engineering_ للمؤلفة Chip Huyen**
 
